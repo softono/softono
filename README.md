@@ -12,11 +12,11 @@
 
 🎓 **B.E. in Computer Science & Engineering** — Gujarat Technological University  
 📍 **India** &nbsp;|&nbsp; 💼 **Open to Consulting & Freelance Projects**  
-🧠 15+ years of shipping robust, scalable, production-ready web solutions
+🧠 10+ years of shipping robust, scalable, production-ready web solutions
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com](https://www.linkedin.com/in/himanshulb))
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:himanshuaier@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://softono.com/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://himanshu.softono.com)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 > *"I don't just write code — I architect solutions that scale."*
 
-I'm a **Senior Full-Stack PHP Developer & Technical Consultant** with over **15 years of professional experience** building enterprise-grade web applications. From architecting microservices to real-time communication systems, I thrive on turning complex requirements into elegant, high-performance software.
+I'm a **Senior Full-Stack PHP Developer & Technical Consultant** with over **10+ years of professional experience** building enterprise-grade web applications. From architecting microservices to real-time communication systems, I thrive on turning complex requirements into elegant, high-performance software.
 
 - 🔧 Deep expertise across the **entire web stack** — backend to DevOps
 - ⚡ Passionate about **real-time systems**, **API integrations**, and **cloud infrastructure**
